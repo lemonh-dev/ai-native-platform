@@ -43,7 +43,7 @@ Priority: **P0** = foundation / critical path; **P1** = required for pilot or re
 
 | ID | Document | Domain | Priority | Initial status |
 |---|---|---|---|---|
-| MAS-001 | LEMONH System Blueprint | Master | P0 | Planned |
+| MAS-001 | [LEMONH System Blueprint](../../02_ARCHITECTURE/LEMONH-System-Blueprint-v0.1.md) | Master | P0 | Draft |
 | MAS-002 | Product Vision, Mission & Positioning | Master | P0 | Existing — Review |
 | MAS-003 | System Context & Boundary | Master | P0 | Planned |
 | MAS-004 | Lifecycle & Operating Model | Master | P1 | Planned |
