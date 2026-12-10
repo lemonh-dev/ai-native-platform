@@ -23,6 +23,7 @@
 - [Document Control Standard](01_GOVERNANCE/01_Document_Control/Document-Control-Standard.md)
 - [Requirement Traceability Matrix](01_GOVERNANCE/04_Requirement_Traceability/Requirement-Traceability-Matrix.md)
 - [Documentation Roadmap](01_GOVERNANCE/Documentation-Roadmap.md)
+- [LEMONH System Blueprint v0.1](02_ARCHITECTURE/LEMONH-System-Blueprint-v0.1.md) — Draft, pending Founder approval.
 - [Architecture Baseline & Open Decisions](02_ARCHITECTURE/Architecture-Baseline-and-Open-Decisions.md)
 
 ## Important status rules
